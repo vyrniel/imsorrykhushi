@@ -1,0 +1,924 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Khushi 🌸</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Lora:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --blush: #f9c4c4;
+    --rose: #e8758a;
+    --deep: #c0415a;
+    --cream: #fff8f5;
+    --petal: #fde8ec;
+    --lavender: #e8d5f5;
+    --gold: #d4a574;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    background: var(--cream);
+    font-family: 'Lora', serif;
+    color: #3a2a2a;
+    overflow-x: hidden;
+    cursor: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='20' height='20' viewBox='0 0 20 20'%3E%3Ctext y='16' font-size='16'%3E🌸%3C/text%3E%3C/svg%3E"), auto;
+  }
+
+  /* Floating petals */
+  .petal-bg {
+    position: fixed;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    pointer-events: none;
+    z-index: 0;
+    overflow: hidden;
+  }
+
+  .petal {
+    position: absolute;
+    font-size: 1.2rem;
+    animation: fallDown linear infinite;
+    opacity: 0.4;
+  }
+
+  @keyframes fallDown {
+    0% { transform: translateY(-50px) rotate(0deg); opacity: 0; }
+    10% { opacity: 0.4; }
+    90% { opacity: 0.3; }
+    100% { transform: translateY(110vh) rotate(360deg); opacity: 0; }
+  }
+
+  /* ===== HEADER ===== */
+  .header {
+    position: relative;
+    z-index: 2;
+    text-align: center;
+    padding: 80px 20px 60px;
+    background: linear-gradient(180deg, #fde8ec 0%, var(--cream) 100%);
+  }
+
+  .header-emoji {
+    font-size: 4rem;
+    display: block;
+    animation: floatBounce 3s ease-in-out infinite;
+    margin-bottom: 20px;
+  }
+
+  @keyframes floatBounce {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-12px); }
+  }
+
+  .header h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(2.5rem, 6vw, 5rem);
+    font-style: italic;
+    color: var(--deep);
+    line-height: 1.1;
+    margin-bottom: 12px;
+    animation: fadeSlideIn 1.2s ease both;
+  }
+
+  .header .subtitle {
+    font-size: 1rem;
+    color: var(--rose);
+    letter-spacing: 0.3em;
+    text-transform: uppercase;
+    animation: fadeSlideIn 1.5s ease both;
+  }
+
+  @keyframes fadeSlideIn {
+    from { opacity: 0; transform: translateY(30px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  .divider {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    margin: 40px auto;
+    max-width: 400px;
+  }
+
+  .divider-line {
+    flex: 1;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, var(--rose), transparent);
+  }
+
+  /* ===== LETTER CONTAINER ===== */
+  .letter-wrap {
+    position: relative;
+    z-index: 2;
+    max-width: 780px;
+    margin: 0 auto;
+    padding: 0 24px 60px;
+  }
+
+  .letter-paper {
+    background: white;
+    border-radius: 3px;
+    padding: 60px 70px;
+    box-shadow:
+      0 2px 4px rgba(0,0,0,0.06),
+      0 8px 24px rgba(192,65,90,0.08),
+      0 0 0 1px rgba(232,117,138,0.1);
+    position: relative;
+    animation: paperReveal 1.5s ease both;
+  }
+
+  @keyframes paperReveal {
+    from { opacity: 0; transform: translateY(40px) rotate(-0.5deg); }
+    to { opacity: 1; transform: translateY(0) rotate(0deg); }
+  }
+
+  .letter-paper::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 60px;
+    width: 1px;
+    height: 100%;
+    background: rgba(232,117,138,0.2);
+  }
+
+  .letter-date {
+    text-align: right;
+    font-style: italic;
+    color: var(--rose);
+    font-size: 0.9rem;
+    margin-bottom: 36px;
+  }
+
+  .letter-greeting {
+    font-family: 'Playfair Display', serif;
+    font-size: 2rem;
+    color: var(--deep);
+    margin-bottom: 30px;
+    font-style: italic;
+  }
+
+  .letter-body p {
+    font-size: 1.07rem;
+    line-height: 1.95;
+    margin-bottom: 24px;
+    color: #3a2a2a;
+    animation: paragraphReveal 0.8s ease both;
+  }
+
+  .letter-body p:nth-child(1) { animation-delay: 0.2s; }
+  .letter-body p:nth-child(2) { animation-delay: 0.4s; }
+  .letter-body p:nth-child(3) { animation-delay: 0.6s; }
+  .letter-body p:nth-child(4) { animation-delay: 0.8s; }
+  .letter-body p:nth-child(5) { animation-delay: 1.0s; }
+  .letter-body p:nth-child(6) { animation-delay: 1.2s; }
+  .letter-body p:nth-child(7) { animation-delay: 1.4s; }
+  .letter-body p:nth-child(8) { animation-delay: 1.6s; }
+
+  @keyframes paragraphReveal {
+    from { opacity: 0; transform: translateX(-10px); }
+    to { opacity: 1; transform: translateX(0); }
+  }
+
+  .highlight {
+    color: var(--deep);
+    font-weight: 600;
+  }
+
+  .italic-em {
+    font-style: italic;
+    color: var(--rose);
+  }
+
+  .letter-sign {
+    margin-top: 40px;
+    text-align: right;
+  }
+
+  .letter-sign p {
+    color: #3a2a2a;
+    margin-bottom: 6px !important;
+  }
+
+  .letter-sign .name {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.8rem;
+    font-style: italic;
+    color: var(--deep);
+    display: block;
+    margin-top: 8px;
+  }
+
+  /* ===== SECTION BREAK ===== */
+  .section-break {
+    text-align: center;
+    padding: 50px 20px 20px;
+    position: relative;
+    z-index: 2;
+  }
+
+  .section-break h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(1.8rem, 4vw, 3rem);
+    color: var(--deep);
+    font-style: italic;
+    margin-bottom: 8px;
+  }
+
+  .section-break p {
+    color: var(--rose);
+    font-size: 0.9rem;
+    letter-spacing: 0.2em;
+  }
+
+  /* ===== CLINGY CARDS ===== */
+  .clingy-grid {
+    position: relative;
+    z-index: 2;
+    max-width: 900px;
+    margin: 30px auto 0;
+    padding: 0 24px;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(270px, 1fr));
+    gap: 20px;
+  }
+
+  .clingy-card {
+    background: white;
+    border-radius: 18px;
+    padding: 32px 28px;
+    box-shadow: 0 4px 20px rgba(192,65,90,0.1);
+    border: 1.5px solid var(--petal);
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    animation: cardPop 0.6s ease both;
+  }
+
+  .clingy-card:hover {
+    transform: translateY(-6px) rotate(0.5deg);
+    box-shadow: 0 12px 32px rgba(192,65,90,0.18);
+  }
+
+  .clingy-card:nth-child(1) { animation-delay: 0.1s; }
+  .clingy-card:nth-child(2) { animation-delay: 0.2s; }
+  .clingy-card:nth-child(3) { animation-delay: 0.3s; }
+  .clingy-card:nth-child(4) { animation-delay: 0.4s; }
+  .clingy-card:nth-child(5) { animation-delay: 0.5s; }
+  .clingy-card:nth-child(6) { animation-delay: 0.6s; }
+
+  @keyframes cardPop {
+    from { opacity: 0; transform: scale(0.85); }
+    to { opacity: 1; transform: scale(1); }
+  }
+
+  .clingy-card .card-emoji {
+    font-size: 2.5rem;
+    display: block;
+    margin-bottom: 14px;
+    animation: floatBounce 3s ease-in-out infinite;
+  }
+
+  .clingy-card:nth-child(2) .card-emoji { animation-delay: 0.5s; }
+  .clingy-card:nth-child(3) .card-emoji { animation-delay: 1s; }
+  .clingy-card:nth-child(4) .card-emoji { animation-delay: 1.5s; }
+  .clingy-card:nth-child(5) .card-emoji { animation-delay: 2s; }
+  .clingy-card:nth-child(6) .card-emoji { animation-delay: 2.5s; }
+
+  .clingy-card h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.2rem;
+    color: var(--deep);
+    margin-bottom: 10px;
+  }
+
+  .clingy-card p {
+    font-size: 0.93rem;
+    line-height: 1.7;
+    color: #5a3a3a;
+  }
+
+  /* ===== MINI GAMES ===== */
+  .games-section {
+    position: relative;
+    z-index: 2;
+    max-width: 900px;
+    margin: 50px auto 0;
+    padding: 0 24px;
+  }
+
+  .game-box {
+    background: white;
+    border-radius: 20px;
+    padding: 36px;
+    box-shadow: 0 4px 20px rgba(192,65,90,0.1);
+    border: 1.5px solid var(--petal);
+    margin-bottom: 24px;
+  }
+
+  .game-box h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.4rem;
+    color: var(--deep);
+    margin-bottom: 16px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+  /* TRUTH GAME */
+  .truth-btn {
+    background: linear-gradient(135deg, var(--blush), var(--petal));
+    border: 2px solid var(--rose);
+    color: var(--deep);
+    font-family: 'Lora', serif;
+    font-size: 1rem;
+    padding: 12px 28px;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    display: block;
+    margin: 16px auto;
+  }
+
+  .truth-btn:hover {
+    background: linear-gradient(135deg, var(--rose), var(--deep));
+    color: white;
+    transform: scale(1.05);
+  }
+
+  .truth-output {
+    text-align: center;
+    font-style: italic;
+    color: var(--deep);
+    font-size: 1.05rem;
+    min-height: 40px;
+    padding: 14px;
+    background: var(--petal);
+    border-radius: 12px;
+    margin-top: 12px;
+    display: none;
+    animation: popIn 0.4s ease;
+  }
+
+  @keyframes popIn {
+    from { transform: scale(0.8); opacity: 0; }
+    to { transform: scale(1); opacity: 1; }
+  }
+
+  /* MOOD PICKER */
+  .mood-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    justify-content: center;
+    margin-top: 14px;
+  }
+
+  .mood-btn {
+    font-size: 1.5rem;
+    background: var(--petal);
+    border: 2px solid transparent;
+    border-radius: 12px;
+    padding: 10px 14px;
+    cursor: pointer;
+    transition: all 0.3s;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+    font-family: 'Lora', serif;
+    font-size: 0.75rem;
+    color: var(--deep);
+  }
+
+  .mood-btn span.em { font-size: 1.8rem; }
+
+  .mood-btn:hover, .mood-btn.selected {
+    border-color: var(--rose);
+    background: white;
+    transform: scale(1.08);
+    box-shadow: 0 4px 12px rgba(232,117,138,0.25);
+  }
+
+  .mood-response {
+    margin-top: 16px;
+    text-align: center;
+    font-style: italic;
+    color: var(--deep);
+    font-size: 1rem;
+    min-height: 30px;
+  }
+
+  /* LOVE COUNTER */
+  .counter-wrap {
+    text-align: center;
+  }
+
+  .counter-display {
+    font-family: 'Playfair Display', serif;
+    font-size: 3rem;
+    color: var(--deep);
+    display: block;
+    margin: 12px 0;
+    transition: all 0.2s;
+  }
+
+  .counter-display.pop {
+    transform: scale(1.3);
+    color: var(--rose);
+  }
+
+  .counter-btn {
+    font-size: 2rem;
+    background: linear-gradient(135deg, var(--blush), var(--petal));
+    border: 2px solid var(--rose);
+    border-radius: 50%;
+    width: 60px;
+    height: 60px;
+    cursor: pointer;
+    transition: all 0.2s;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .counter-btn:hover { transform: scale(1.15); }
+  .counter-btn:active { transform: scale(0.9); }
+
+  .counter-msg {
+    font-style: italic;
+    color: var(--rose);
+    font-size: 0.95rem;
+    margin-top: 10px;
+    min-height: 24px;
+  }
+
+  /* SCRATCH CARD */
+  .scratch-area {
+    position: relative;
+    width: 100%;
+    max-width: 320px;
+    height: 100px;
+    margin: 16px auto;
+    border-radius: 16px;
+    overflow: hidden;
+    cursor: pointer;
+  }
+
+  canvas#scratchCanvas {
+    position: absolute;
+    top: 0; left: 0;
+    border-radius: 16px;
+    touch-action: none;
+  }
+
+  .scratch-reveal {
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(135deg, var(--blush), var(--lavender));
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
+    font-size: 1.1rem;
+    color: var(--deep);
+    padding: 16px;
+    text-align: center;
+  }
+
+  /* CLOSING */
+  .closing {
+    position: relative;
+    z-index: 2;
+    text-align: center;
+    padding: 60px 24px 80px;
+    max-width: 680px;
+    margin: 40px auto 0;
+  }
+
+  .closing-heart {
+    font-size: 5rem;
+    display: block;
+    animation: heartbeat 1.5s ease-in-out infinite;
+    margin-bottom: 24px;
+  }
+
+  @keyframes heartbeat {
+    0%, 100% { transform: scale(1); }
+    14% { transform: scale(1.15); }
+    28% { transform: scale(1); }
+    42% { transform: scale(1.1); }
+    70% { transform: scale(1); }
+  }
+
+  .closing h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(1.8rem, 4vw, 3rem);
+    font-style: italic;
+    color: var(--deep);
+    margin-bottom: 20px;
+    line-height: 1.3;
+  }
+
+  .closing p {
+    font-size: 1.05rem;
+    line-height: 1.9;
+    color: #5a3a3a;
+    margin-bottom: 16px;
+  }
+
+  .final-note {
+    margin-top: 40px;
+    background: white;
+    border-radius: 20px;
+    padding: 36px;
+    box-shadow: 0 4px 20px rgba(192,65,90,0.1);
+    border: 1.5px solid var(--petal);
+    font-style: italic;
+    font-size: 1.1rem;
+    color: var(--deep);
+    line-height: 1.9;
+  }
+
+  .confetti-btn {
+    margin-top: 30px;
+    background: linear-gradient(135deg, var(--rose), var(--deep));
+    color: white;
+    font-family: 'Lora', serif;
+    font-size: 1.05rem;
+    padding: 14px 36px;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: all 0.3s;
+    box-shadow: 0 4px 16px rgba(192,65,90,0.35);
+  }
+
+  .confetti-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 24px rgba(192,65,90,0.45);
+  }
+
+  .confetti-piece {
+    position: fixed;
+    pointer-events: none;
+    z-index: 999;
+    font-size: 1.4rem;
+    animation: confettiFall 3s ease-in forwards;
+  }
+
+  @keyframes confettiFall {
+    0% { transform: translateY(-50px) rotate(0); opacity: 1; }
+    100% { transform: translateY(110vh) rotate(720deg); opacity: 0; }
+  }
+
+  @media (max-width: 600px) {
+    .letter-paper { padding: 36px 24px; }
+    .letter-paper::before { display: none; }
+  }
+</style>
+</head>
+<body>
+
+<!-- Floating petals -->
+<div class="petal-bg" id="petalBg"></div>
+
+<!-- HEADER -->
+<header class="header">
+  <span class="header-emoji">🌸</span>
+  <h1>A Letter From My Heart,<br>To Yours</h1>
+  <p class="subtitle">For Khushi, with everything I have</p>
+</header>
+
+<!-- LETTER -->
+<div class="letter-wrap">
+  <div class="letter-paper">
+    <div class="letter-date">February 2026 🌷</div>
+    <div class="letter-greeting">My dear Khushi,</div>
+    <div class="letter-body">
+
+      <p>Okay so I'm just going to say it. <span class="highlight">I'm sorry.</span> And I don't mean it in that half-hearted way people say sorry when they just want the conversation to end. I mean it properly. Like I've been sitting with this and I actually mean it.</p>
+
+      <p>I know I have ego issues. I'm not going to pretend I don't. It's gotten in the way with a lot of people and honestly with most of them I didn't really care enough to do anything about it. That's just how I've always been with the world.</p>
+
+      <p>But you're different. You've always been different. I don't know how to fully explain it but with you the ego thing just doesn't exist. It never did. I never had it with you and I never will. And if I ever came across as distant or cold or stubborn, that wasn't me having ego with you. That was just me being bad at saying what I actually feel. I go quiet when I should talk. I pull back when I should lean in. That's my thing, my flaw, not something I ever meant to do to you.</p>
+
+      <p>I never ignored you. I want you to know that clearly. I never stopped caring or valuing you. You've always mattered to me, probably more than I ever made you feel, and that's the part I'm genuinely sorry about. Because you shouldn't have had to guess. You shouldn't have been left wondering where you stand with me.</p>
+
+      <p>The idea of you feeling unimportant in my life honestly hurts to even think about. That's the last thing I'd ever want. If I made you feel that way, even for a second, that's on me completely and I take full responsibility for it.</p>
+
+      <p>I'm not someone who writes things like this often. Actually I really don't. So the fact that I'm sitting here trying to find the right words should tell you something. <span class="italic-em">You're not someone I could ever just be careless about.</span> That's not possible for me with you.</p>
+
+      <p>I'm not going to just value you quietly in my head anymore and hope you somehow feel it. I'm going to actually show it. I don't want you guessing your place with me because your place has always been important and I should have made that clear a long time ago.</p>
+
+      <p>I'm sorry Khushi. genuinely, fully, properly sorry. And I mean that with everything I have.</p>
+
+      <div class="letter-sign">
+        <p>With everything I've got,</p>
+        <span class="name">Yours 🌸</span>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- DIVIDER -->
+<div class="section-break">
+  <div class="divider"><div class="divider-line"></div>💕<div class="divider-line"></div></div>
+  <h2>And Now... The Clingy Part</h2>
+  <p>Because I can't help it, okay? That's just how it is with you.</p>
+</div>
+
+<!-- CLINGY CARDS -->
+<div class="clingy-grid">
+  <div class="clingy-card">
+    <span class="card-emoji">🐣</span>
+    <h3>You're my favorite person</h3>
+    <p>Not just right now. Like, consistently, annoying levels of favorite. You could be doing the most boring thing and I'd still pick watching you over everything else.</p>
+  </div>
+  <div class="clingy-card">
+    <span class="card-emoji">🌙</span>
+    <h3>I think about you too much</h3>
+    <p>It's kind of embarrassing actually. Random moments. Random thoughts. Just you, somehow, floating in. My brain has decided you live there rent-free and honestly I'm not complaining.</p>
+  </div>
+  <div class="clingy-card">
+    <span class="card-emoji">🫂</span>
+    <h3>I'd choose you every time</h3>
+    <p>In any timeline, any universe, any version of events, I'd still find my way to you. You're not just a choice I made. You're a choice I keep making, over and over.</p>
+  </div>
+  <div class="clingy-card">
+    <span class="card-emoji">🌸</span>
+    <h3>Your happiness matters more than my ego</h3>
+    <p>And trust me, that's saying a lot. Because I don't say this to many people. But for you? I'd drop every wall, every defense, every stubborn part of me. Just for you.</p>
+  </div>
+  <div class="clingy-card">
+    <span class="card-emoji">☁️</span>
+    <h3>You make things softer</h3>
+    <p>I'm not exactly the warmest person. But somehow around you everything in me softens a little. Like you have this quiet effect on me that I can't explain and don't want to.</p>
+  </div>
+  <div class="clingy-card">
+    <span class="card-emoji">💌</span>
+    <h3>I'll keep showing up</h3>
+    <p>Not just when it's easy. Not just when things are good. I'm going to keep showing up for you, consistently, because that's what you deserve and that's what I want to give you.</p>
+  </div>
+</div>
+
+<!-- MINI GAMES -->
+<div class="section-break" style="padding-top: 50px;">
+  <div class="divider"><div class="divider-line"></div>🎀<div class="divider-line"></div></div>
+  <h2>Mini Games For You 🎮</h2>
+  <p>Because I know you need entertainment when you're in your feelings</p>
+</div>
+
+<div class="games-section">
+
+  <!-- TRUTH GENERATOR -->
+  <div class="game-box">
+    <h3>💬 Sweet Truth Generator</h3>
+    <p style="color:#5a3a3a; font-size:0.95rem; margin-bottom:10px;">Press the button to get a sweet truth about how I feel about you.</p>
+    <button class="truth-btn" onclick="showTruth()">Reveal a truth 🌸</button>
+    <div class="truth-output" id="truthOutput"></div>
+  </div>
+
+  <!-- MOOD CHECKER -->
+  <div class="game-box">
+    <h3>🌈 How Are You Feeling Right Now?</h3>
+    <p style="color:#5a3a3a; font-size:0.95rem;">Pick your mood and I'll say something just for that:</p>
+    <div class="mood-grid">
+      <button class="mood-btn" onclick="showMood('sad')"><span class="em">🥺</span>Sad</button>
+      <button class="mood-btn" onclick="showMood('mad')"><span class="em">😤</span>Mad at you</button>
+      <button class="mood-btn" onclick="showMood('soft')"><span class="em">🥰</span>Soft</button>
+      <button class="mood-btn" onclick="showMood('okay')"><span class="em">😌</span>Okay-ish</button>
+      <button class="mood-btn" onclick="showMood('miss')"><span class="em">💔</span>Missing you</button>
+    </div>
+    <div class="mood-response" id="moodResponse"></div>
+  </div>
+
+  <!-- LOVE COUNTER -->
+  <div class="game-box">
+    <h3>❤️ How Much Do I Care About You?</h3>
+    <p style="color:#5a3a3a; font-size:0.95rem; margin-bottom:16px;">Press the heart to count. (Spoiler: there's no limit.)</p>
+    <div class="counter-wrap">
+      <span class="counter-display" id="counterNum">0</span>
+      <div style="font-size:0.85rem; color:var(--rose); margin-bottom:14px;">times and counting...</div>
+      <button class="counter-btn" onclick="addLove()">❤️</button>
+      <div class="counter-msg" id="counterMsg"></div>
+    </div>
+  </div>
+
+  <!-- SCRATCH CARD -->
+  <div class="game-box">
+    <h3>🎴 Scratch Card, What I Wish For You</h3>
+    <p style="color:#5a3a3a; font-size:0.95rem; margin-bottom:8px;">Scratch to reveal something just for you 🌸</p>
+    <div class="scratch-area">
+      <div class="scratch-reveal" id="scratchReveal">
+        ✨ I wish you'd always know how truly, deeply loved you are, especially by me. Always you, Khushi. ✨
+      </div>
+      <canvas id="scratchCanvas"></canvas>
+    </div>
+    <p style="text-align:center; font-size:0.85rem; color:var(--rose); margin-top:10px; font-style:italic;">Click or drag to scratch!</p>
+  </div>
+
+  <!-- WOULD YOU RATHER -->
+  <div class="game-box">
+    <h3>🌷 Would I Rather...</h3>
+    <p style="color:#5a3a3a; font-size:0.95rem; margin-bottom:14px;">Click each one to see what I'd really choose:</p>
+    <div id="wyrGrid" style="display:flex; flex-direction:column; gap:12px;"></div>
+  </div>
+
+</div>
+
+<!-- CLOSING -->
+<div class="closing">
+  <div class="divider"><div class="divider-line"></div>🌸<div class="divider-line"></div></div>
+  <span class="closing-heart">💗</span>
+  <h2>"You're stuck with me, by the way."</h2>
+  <p>Not in a scary way. In the best way. In the <em>I genuinely want to be someone who makes your days softer</em> kind of way.</p>
+  <p>I said sorry at the start of this letter because you deserved that first. But I want to end it with something that might matter even more: <strong style="color:var(--deep);">I'm choosing you.</strong> Not despite everything. Because of everything.</p>
+  <p>Because you're Khushi. And that has always been enough of a reason.</p>
+
+  <div class="final-note">
+    "Mero ego jo sita ni hunxa,<br>
+    but not you. Never you.<br>
+    You're the exception I didn't know I needed.<br>
+    You always will be." 🌸
+  </div>
+
+  <button class="confetti-btn" onclick="launchConfetti()">🎉 Celebrate us?</button>
+</div>
+
+<script>
+  // FLOATING PETALS
+  const emojis = ['🌸','🌷','💕','✨','🌺','💗'];
+  const bg = document.getElementById('petalBg');
+  for (let i = 0; i < 18; i++) {
+    const p = document.createElement('div');
+    p.className = 'petal';
+    p.textContent = emojis[Math.floor(Math.random() * emojis.length)];
+    p.style.left = Math.random() * 100 + '%';
+    p.style.animationDuration = (8 + Math.random() * 12) + 's';
+    p.style.animationDelay = (Math.random() * 15) + 's';
+    p.style.fontSize = (0.8 + Math.random() * 1) + 'rem';
+    bg.appendChild(p);
+  }
+
+  // TRUTH GENERATOR
+  const truths = [
+    "You are genuinely one of the most important people in my world. Not exaggerating. Not being sweet. Just facts. 🌸",
+    "The way you exist just... does something to me. I can't explain it, I just know it's real. 💕",
+    "If ego had a switch, I turned it fully off the moment you came into my life. And I never turned it back on. 🌷",
+    "I think about your happiness more than you'd probably ever guess. Like genuinely. ☁️",
+    "You deserve someone who shows up, and I'm sorry I wasn't always that. But I want to be. I really do. 💗",
+    "You're the kind of person who makes even stubborn people like me want to be softer. That's rare, Khushi. 🌺",
+    "There's not a version of me that doesn't care about you deeply. Not one. ✨",
+    "Every quiet moment I've ever been around you has mattered to me more than you know. 🫶",
+    "You make me want to be better. Not for you but with you. There's a difference, and you're the one who taught me that. 💌",
+    "You are not someone I could ever be careless about. That's not possible for me. Not with you. 🌸"
+  ];
+
+  let lastTruth = -1;
+  function showTruth() {
+    let idx;
+    do { idx = Math.floor(Math.random() * truths.length); } while (idx === lastTruth);
+    lastTruth = idx;
+    const el = document.getElementById('truthOutput');
+    el.style.display = 'block';
+    el.style.animation = 'none';
+    el.offsetHeight;
+    el.style.animation = 'popIn 0.4s ease';
+    el.textContent = truths[idx];
+  }
+
+  // MOOD
+  const moodMap = {
+    sad: "Hey. I know. I know it's hard right now. But I'm not going anywhere, okay? Not when you're sad. Especially not then. 🫂 You don't have to be okay right now.",
+    mad: "Yeah, you're allowed to be mad at me. I probably deserve it. But I'm still here, still caring, still not going anywhere. Mad or not, you matter to me. 💕",
+    soft: "Good. Stay soft. Let me just... sit here with you in it. You deserve all the soft things in the world, Khushi. All of them. 🌸",
+    okay: "Okay-ish is valid. We don't have to be fine to be together. I'm here for the okay-ish days too. We can just be. ☁️",
+    miss: "I know. Me too. But hey, you've got this letter. And behind every word in it is me, hoping you're okay, hoping you know you're loved. 💗"
+  };
+
+  function showMood(mood) {
+    document.querySelectorAll('.mood-btn').forEach(b => b.classList.remove('selected'));
+    event.currentTarget.classList.add('selected');
+    document.getElementById('moodResponse').textContent = moodMap[mood];
+  }
+
+  // LOVE COUNTER
+  let loveCount = 0;
+  const msgs = ['', 'Just the beginning...', 'Still going! 💕', 'And more!', 'Infinity incoming...', 
+    'You see? I told you.', 'No cap, this is real 🌸', 'I literally cannot stop 💗',
+    'Okay this is getting ridiculous (in the best way)', 'There is no ceiling for this. None.'];
+  
+  function addLove() {
+    loveCount++;
+    const el = document.getElementById('counterNum');
+    el.textContent = loveCount.toLocaleString();
+    el.classList.add('pop');
+    setTimeout(() => el.classList.remove('pop'), 200);
+    const msgEl = document.getElementById('counterMsg');
+    const idx = Math.min(loveCount, msgs.length - 1);
+    msgEl.textContent = msgs[idx];
+  }
+
+  // SCRATCH CANVAS
+  const canvas = document.getElementById('scratchCanvas');
+  const ctx = canvas.getContext('2d');
+  const area = canvas.parentElement;
+
+  function initScratch() {
+    canvas.width = area.offsetWidth;
+    canvas.height = area.offsetHeight;
+    const grad = ctx.createLinearGradient(0, 0, canvas.width, canvas.height);
+    grad.addColorStop(0, '#e8758a');
+    grad.addColorStop(1, '#c0415a');
+    ctx.fillStyle = grad;
+    ctx.fillRect(0, 0, canvas.width, canvas.height);
+    ctx.font = 'bold 18px Lora, serif';
+    ctx.fillStyle = 'rgba(255,255,255,0.6)';
+    ctx.textAlign = 'center';
+    ctx.fillText('✨ Scratch me! ✨', canvas.width/2, canvas.height/2);
+  }
+
+  initScratch();
+  canvas.globalCompositeOperation = 'destination-out';
+
+  let scratching = false;
+
+  function scratch(x, y) {
+    ctx.globalCompositeOperation = 'destination-out';
+    ctx.beginPath();
+    ctx.arc(x, y, 28, 0, Math.PI * 2);
+    ctx.fill();
+  }
+
+  canvas.addEventListener('mousedown', e => { scratching = true; });
+  canvas.addEventListener('mouseup', () => scratching = false);
+  canvas.addEventListener('mousemove', e => {
+    if (!scratching) return;
+    const r = canvas.getBoundingClientRect();
+    scratch(e.clientX - r.left, e.clientY - r.top);
+  });
+  canvas.addEventListener('click', e => {
+    const r = canvas.getBoundingClientRect();
+    scratch(e.clientX - r.left, e.clientY - r.top);
+  });
+  canvas.addEventListener('touchstart', e => { scratching = true; e.preventDefault(); }, {passive:false});
+  canvas.addEventListener('touchend', () => scratching = false);
+  canvas.addEventListener('touchmove', e => {
+    if (!scratching) return;
+    e.preventDefault();
+    const r = canvas.getBoundingClientRect();
+    scratch(e.touches[0].clientX - r.left, e.touches[0].clientY - r.top);
+  }, {passive:false});
+
+  // WOULD YOU RATHER
+  const wyrData = [
+    { q: "Have my ego OR have you?", a: "You. Obviously. Every single time. I don't even need to think. 🌸" },
+    { q: "Fight with you OR lose you?", a: "Fight. Because at least it means we're still close enough to argue. I never want to lose you. 💕" },
+    { q: "Pretend everything's fine OR be honest?", a: "Be honest. Because you deserve honesty. Even the uncomfortable kind. Always. 🌷" },
+    { q: "Be right OR make you smile?", a: "Make you smile. 1000 times over. Being right means nothing if you're hurting. 💗" }
+  ];
+
+  const wyrGrid = document.getElementById('wyrGrid');
+  wyrData.forEach((item, i) => {
+    const div = document.createElement('div');
+    div.style.cssText = 'background:var(--petal); border-radius:14px; padding:16px 20px; cursor:pointer; transition:all 0.3s; border:2px solid transparent;';
+    div.innerHTML = `<div style="font-weight:600; color:var(--deep); margin-bottom:6px; font-family:Playfair Display,serif;">🌸 Would I rather... ${item.q}</div><div class="wyr-ans" style="display:none; font-style:italic; color:var(--rose); margin-top:8px; font-size:0.95rem;">${item.a}</div>`;
+    div.onclick = function() {
+      const ans = this.querySelector('.wyr-ans');
+      if (ans.style.display === 'none') {
+        ans.style.display = 'block';
+        this.style.borderColor = 'var(--rose)';
+        this.style.background = 'white';
+      } else {
+        ans.style.display = 'none';
+        this.style.borderColor = 'transparent';
+        this.style.background = 'var(--petal)';
+      }
+    };
+    wyrGrid.appendChild(div);
+  });
+
+  // CONFETTI
+  const conf = ['🌸','💕','✨','🌷','💗','🎀','🌺','🫶'];
+  function launchConfetti() {
+    for (let i = 0; i < 40; i++) {
+      setTimeout(() => {
+        const el = document.createElement('div');
+        el.className = 'confetti-piece';
+        el.textContent = conf[Math.floor(Math.random() * conf.length)];
+        el.style.left = Math.random() * 100 + 'vw';
+        el.style.top = '-60px';
+        el.style.animationDuration = (2 + Math.random() * 2) + 's';
+        el.style.animationDelay = (Math.random() * 0.8) + 's';
+        document.body.appendChild(el);
+        setTimeout(() => el.remove(), 4000);
+      }, i * 60);
+    }
+  }
+</script>
+</body>
+</html>
